@@ -8,6 +8,15 @@
     	"rating": "6.5/10",
     	"extra_info": "Interesting little puzzle game where you die if you take more than 5 steps. The puzzles have very unique ideas and it even gets difficult. 3 playthroughs."
     },
+	{
+    	"title": "77p egg: Eggwife",
+    	"playtime": "2 hours",
+    	"completion": "Unfinished",
+    	"platform": "PC",
+    	"dlc": "N/A",
+    	"rating": "6/10",
+    	"extra_info": "Literally peak."
+    },
     {
     	"title": "A Dance of Fire and Ice",
     	"playtime": "47 hours",
@@ -185,7 +194,7 @@
     	"completion": "Finished",
     	"platform": "Switch",
     	"dlc": "N/A",
-    	"rating": "8.5/10",
+    	"rating": "8/10",
     	"extra_info": "This is a good follower to the first game, keeping everything that i enjoyed about that one and still being awesome and wicked, just like a bayonetta game should be. 2 playthroughs."
     },
 	{
@@ -235,12 +244,12 @@
     },
 	{
     	"title": "Bloodborne",
-    	"playtime": "105 hours",
+    	"playtime": "175 hours",
     	"completion": "100%",
     	"platform": "PS4",
     	"dlc": "Yes",
     	"rating": "8/10",
-    	"extra_info": "Bloodborne is a bit polarizing for me. It has maybe the best world exploration of the soulsborne games, but also has some of the worst bosses (except for DLC). The PS4 is barely strong enough to run it, with some bosses or enemy heavy areas causing lag. It is however still a great soulslike. 2 playthroughs, including unfinished blood level 4 run."
+    	"extra_info": "Bloodborne is a bit polarizing for me. It has maybe the best world exploration of the soulsborne games, but also has some of the worst bosses (except for DLC). The PS4 is barely strong enough to run it, with some bosses or enemy heavy areas causing lag. It is however still a great soulslike. 2 playthroughs, including almost finished blood level 4 run."
     },
     {
     	"title": "Bloons Pop!",
@@ -253,12 +262,12 @@
     },
 	{
     	"title": "Blue Prince",
-    	"playtime": "50 hours",
-    	"completion": "Finished",
+    	"playtime": "150 hours",
+    	"completion": "100%",
     	"platform": "Switch",
     	"dlc": "N/A",
-    	"rating": "7/10",
-    	"extra_info": "I never thought a game mixing puzzles and roguelike elements could work, but it's very fun and interesting. Only real complaint is how some things feel too luck dependent sometimes."
+    	"rating": "7.5/10",
+    	"extra_info": "I never thought a game mixing puzzles and roguelike elements could work, but it's very fun and interesting. Only real complaint is how some things feel too luck dependent sometimes, making it tedious if you want to accomplish something specific on a run."
     },
     {
     	"title": "Bomb Chicken",
@@ -347,7 +356,7 @@
     	"completion": "Dropped",
     	"platform": "PC",
     	"dlc": "N/A",
-    	"rating": "1/10",
+    	"rating": "2/10",
     	"extra_info": "A swedish children's game that has so much charm looking back at it. I always got stuck driving the boat under bridges and never understood how to continue."
     },
     {
@@ -433,12 +442,12 @@
     },
     {
     	"title": "Cookie Clicker",
-    	"playtime": "400 hours",
-    	"completion": "99%",
+    	"playtime": "450 hours",
+    	"completion": "100%",
     	"platform": "Browser",
     	"dlc": "N/A",
     	"rating": "7.5/10",
-    	"extra_info": "Really good idle game with so many customizations and different strategies to abuse cookie gain. Biggest problem is golden cookie rng and waiting for sugar lumps. I'm only missing the 7777 golden cookies achievement because its extremely boring to get."
+    	"extra_info": "Really good idle game with so many customizations and different strategies to abuse cookie gain. Biggest problem is golden cookie rng and waiting for sugar lumps. If you play this game, don't go for 100%, I regret it."
     },
     {
     	"title": "Coromon",
@@ -550,8 +559,8 @@
     },
 	{
     	"title": "Cyber Hook",
-    	"playtime": "4 hours",
-    	"completion": "Unfinished",
+    	"playtime": "11 hours",
+    	"completion": "100%",
     	"platform": "PC",
     	"dlc": "No",
     	"rating": "7/10",
@@ -775,12 +784,12 @@
     },
 	{
     	"title": "Ender Magnolia: Bloom in the Mist",
-    	"playtime": "7 hours",
-    	"completion": "Unfinished",
+    	"playtime": "50 hours",
+    	"completion": "100%",
     	"platform": "Switch",
     	"dlc": "N/A",
-    	"rating": "7/10",
-    	"extra_info": "So far it's somewhat on par with the first game in gameplay and music. I think i'm just not as attached to the characters and story yet."
+    	"rating": "7.5/10",
+    	"extra_info": "A good followup to Ender Lilies. The combat is a bit more developed, generally better bosses, and great visuals. Some of the level design could have been better though."
     },
 	{
 		"title": "Everybody Edits",
@@ -799,6 +808,15 @@
     	"dlc": "N/A",
     	"rating": "8/10",
     	"extra_info": "An awesome racing game with monster trucks. This game really just makes you feel cool as fuck with the sick environments, rad music, and epic visual effects and stunts you can do. 3 playthroughs."
+    },
+	{
+    	"title": "F-ZERO 99",
+    	"playtime": "3 hours",
+    	"completion": "N/A",
+    	"platform": "Switch",
+    	"dlc": "N/A",
+    	"rating": "2.5/10",
+    	"extra_info": "Continuing the 99 players trend, they made an f-zero game with it. I think the big problem with it however is that you really can't catch up if you mess up at all."
     },
     {
     	"title": "Factory Balls (1-4)",
@@ -887,7 +905,7 @@
     	"completion": "N/A",
     	"platform": "Switch",
     	"dlc": "N/A",
-    	"rating": "2/10",
+    	"rating": "1/10",
     	"extra_info": "No... just no. I had to try it to see how it was, but it really is not good. All the characters they keep adding are cringe and childish."
     },
     {
@@ -910,7 +928,7 @@
     },
     {
     	"title": "Geometry Dash",
-    	"playtime": "3235 hours",
+    	"playtime": "3265 hours",
     	"completion": "99%",
     	"platform": "PC & Mobile",
     	"dlc": "N/A",
@@ -1063,10 +1081,10 @@
     },
     {
     	"title": "Hollow Knight: Silksong",
-    	"playtime": "205 hours",
+    	"playtime": "220 hours",
     	"completion": "100%",
     	"platform": "Switch",
-    	"dlc": "N/A",
+    	"dlc": "Yes",
     	"rating": "9.5/10",
     	"extra_info": "How they managed to improve on the first game amazes me. The movement is better, the world feels even more lively, and the characters and their quests are great. The difficulty can feel off at times since way too many enemies deal double damage. 3 playthroughs, including dashless run and 100% steel soul run."
     },
@@ -1404,6 +1422,15 @@
     	"extra_info": "Really fun racing game, with amazing speedrun content. At the time I was a top 5 speedrunner in the game, and finding new shortcuts was very fun."
     },
 	{
+    	"title": "Madagascar",
+    	"playtime": "40 hours",
+    	"completion": "Finished",
+    	"platform": "Gamecube",
+    	"dlc": "N/A",
+    	"rating": "8.5/10",
+    	"extra_info": "This was such a fun game when I was young. It was essentially the equivalent of Mario 64 for me. All the levels are very fun and different from eachother, and there is so much personality in the characters and the missions. 2 Playthroughs."
+    },
+	{
     	"title": "Make More",
     	"playtime": "30 hours",
     	"completion": "Dropped",
@@ -1477,12 +1504,12 @@
     },
 	{
     	"title": "Mario Kart World",
-    	"playtime": "85 hours",
-    	"completion": "Finished",
+    	"playtime": "95 hours",
+    	"completion": "99%",
     	"platform": "Switch",
     	"dlc": "N/A",
     	"rating": "7.5/10",
-    	"extra_info": "I can't decide how i feel about this game. It has some great tracks, the driving is smooth, and free roam is very cool. The game is however heavily brought down by the intermission tracks, making it hard to want to play this game over mario kart 8 deluxe, as well as the lack of 200cc."
+    	"extra_info": "I can't decide how i feel about this game. It has some great tracks, the driving is smooth, and free roam is very cool. The game is however heavily brought down by the intermission tracks, making it hard to want to play this game over mario kart 8 deluxe, as well as the lack of 200cc. Only missing some grindy badges for 100%."
     },
     {
     	"title": "Mario Party (4-6)",
@@ -1627,6 +1654,24 @@
     	"dlc": "N/A",
     	"rating": "8.5/10",
     	"extra_info": "This is the perfect 2D mario game. Every single level is memorable and fun to play. The multiplayer aspect makes everything better. Just the perfect game to chill out to. The only thing that I would do is improve most of the bosses, but they are at least better than in the other 2D mario games. 5+ playthroughs."
+    },
+	{
+    	"title": "NieR:Automata",
+    	"playtime": "37 hours",
+    	"completion": "Unfinished",
+    	"platform": "PS4",
+    	"dlc": "No",
+    	"rating": "7.5/10",
+    	"extra_info": "As I am currently playing through route B, I'm not sure how i feel about the game. The gameplay is good and some interesting story, but the side quests are quite lacking and are very annoying to do since you unlock fast travel way too late into the game."
+    },
+	{
+    	"title": "One Step From Eden",
+    	"playtime": "6 hours",
+    	"completion": "Unfinished",
+    	"platform": "Switch",
+    	"dlc": "N/A",
+    	"rating": "4/10",
+    	"extra_info": "Decent little roguelike deckbuilder when you fight enemies and dodge projectiles by moving on a small grid. I love the artstyle, but the gameplay feels a little lackluster and very difficult."
     },
     {
     	"title": "Osu!",
@@ -2341,7 +2386,7 @@
     },
     {
     	"title": "Super One More Jump",
-    	"playtime": "47 hours",
+    	"playtime": "52 hours",
     	"completion": "99%",
     	"platform": "Switch",
     	"dlc": "N/A",
@@ -2447,6 +2492,15 @@
     	"rating": "3/10",
     	"extra_info": "A war between stickmen, and they use grenades and assault rifles. It is quite similar to the worms games, but way more simple."
     },
+	{
+    	"title": "Tetris 99",
+    	"playtime": "1 hour",
+    	"completion": "N/A",
+    	"platform": "Switch",
+    	"dlc": "No",
+    	"rating": "3.5/10",
+    	"extra_info": "I do love the idea of 99 player tetris, but the main issue is how the matchmaking can be uneven so it's just impossible to win against some sweats, and you can easily get mass-targeted to make it impossible to survive."
+    },
     {
     	"title": "Tetris Party Deluxe",
     	"playtime": "50 hours",
@@ -2467,7 +2521,7 @@
     },
     {
     	"title": "The Binding of Isaac: Rebirth",
-    	"playtime": "700 hours",
+    	"playtime": "745 hours",
     	"completion": "Finished",
     	"platform": "Switch",
     	"dlc": "Yes",
@@ -2818,7 +2872,7 @@
     },
     {
     	"title": "Xenoblade Chronicles 2",
-    	"playtime": "1435 hours",
+    	"playtime": "1455 hours",
     	"completion": "100%",
     	"platform": "Switch",
     	"dlc": "Yes",
